@@ -1,0 +1,778 @@
+[
+  {
+    "id": "exp_01_edta_hardness",
+    "code": "EXP-01",
+    "title": "Determination of Total Hardness of Water Sample by EDTA Method",
+    "aim": "Part I: Standardize EDTA using 10 mL 0.01 M ZnSO4 (endpoint = 10.0 mL). Part II: Determine total hardness of water sample.",
+    "reaction_type": "complexometric",
+    "titrant_id": "edta_std",
+    "analyte_id": "hard_water",
+    "unknown_conc_range": [
+      0.0065,
+      0.0135
+    ],
+    "required_apparatus": [
+      "burette_50",
+      "conical_flask_250",
+      "pipette_10",
+      "dropper"
+    ],
+    "required_chemicals": [
+      "edta_std",
+      "znso4_std",
+      "hard_water",
+      "nh4_buffer",
+      "ebt"
+    ],
+    "formula_hint": "M2 = (10 × 0.01) / V1  |  Hardness (ppm CaCO3) = (V2 × M2 × 100 × 1000) / 10",
+    "result_unit": "ppm CaCO3",
+    "manual_photos": [
+      "http://127.0.0.1:8000/uploads/exp_01_edta_hardness_2318_exp1.pdf"
+    ],
+    "questions": [
+      "What is hard water?",
+      "Which salts give hardness to water?",
+      "What are units of hardness?",
+      "What are disadvantages of hard water in industries?",
+      "What is principle of EDTA method?",
+      "What is role of buffer in this method?",
+      "What are chemical reactions in this titration?",
+      "What is color of Metal -E BT complex?",
+      "Why the color change is from wine red to blue,at end point?",
+      "How buffer solution of PH10 is prepared?",
+      "Why ZnSO4 is used in standardization of EDTA?",
+      "What do you understand by end point, equivalence point and neutralization point of titration.",
+      "What are the methods for water purification?"
+    ],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Fill burette with Na2EDTA solution.",
+        "required_chemical": "edta_std",
+        "min_volume_ml": 0.01
+      },
+      {
+        "step_no": 2,
+        "instruction": "Pipette 10.0 mL 0.01 M ZnSO4 into conical flask.",
+        "required_chemical": "znso4_std",
+        "min_volume_ml": 10.0
+      },
+      {
+        "step_no": 3,
+        "instruction": "Add 5.0 mL Buffer solution (pH 10).",
+        "required_chemical": "nh4_buffer",
+        "min_volume_ml": 5.0
+      },
+      {
+        "step_no": 4,
+        "instruction": "Add 3–5 drops of Eriochrome Black T (wine-red).",
+        "required_chemical": "ebt",
+        "min_volume_ml": 0.15
+      },
+      {
+        "step_no": 5,
+        "instruction": "Titrate with EDTA till color changes to sky blue (10.0 mL).",
+        "required_chemical": "edta_std",
+        "min_volume_ml": 10.0
+      }
+    ]
+  },
+  {
+    "id": "exp_02_alkalinity",
+    "code": "EXP-02",
+    "title": "To determine alkalinity of water sample",
+    "aim": "To determine the type and amount of alkalinity present in three given water samples using standard N/50 HCl with Phenolphthalein and Methyl Orange indicators.",
+    "reaction_type": "acid_base",
+    "titrant_id": "hcl_std",
+    "analyte_id": "water_sample",
+    "unknown_conc_range": [
+      0.0065,
+      0.0115
+    ],
+    "required_apparatus": [
+      "burette_50",
+      "conical_250",
+      "pipette_10",
+      "measuring_cylinder_100"
+    ],
+    "required_chemicals": [
+      "hcl_std",
+      "water_sample",
+      "phenolphthalein",
+      "methyl_orange"
+    ],
+    "formula_hint": "P = (V1 × N × 50000) / V, M = (V2 × N × 50000) / V",
+    "result_unit": "ppm CaCO3",
+    "manual_photos": [
+      "http://127.0.0.1:8000/uploads/exp_02_alkalinity_9583_exp2.pdf"
+    ],
+    "questions": [
+      "Which salts make water alkaline?",
+      "Why can HCO3- and OH- alkalinity not exist together?",
+      "What are the types of alkalinities?",
+      "What are implications of using strongly alkaline water in a boiler?",
+      "How is alkalinity expressed?",
+      "What is the type of alkalinity if P = 1/2 M?",
+      "What is the relationship between P and M if water contains alkalinity due to only carbonate?",
+      "During titration, which ions get neutralized first?"
+    ],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Fill the burette with standard N/50 HCl solution up to the 0.00 mL mark.",
+        "required_chemical": "hcl_std",
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 2,
+        "instruction": "Take 100 mL of the active Water Sample (Sample 1, 2, or 3) in the conical flask.",
+        "required_chemical": "water_sample",
+        "min_volume_ml": 100.0
+      },
+      {
+        "step_no": 3,
+        "instruction": "Add 2 to 3 drops of Phenolphthalein indicator into the conical flask.",
+        "required_chemical": "phenolphthalein",
+        "min_volume_ml": 0.1
+      },
+      {
+        "step_no": 4,
+        "instruction": "Titrate against N/50 HCl until the Phenolphthalein end point [P] (pink to colorless; if colorless initially, V1 = 0) and record V1.",
+        "required_chemical": "hcl_std",
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 5,
+        "instruction": "To the same solution, add 2 to 3 drops of Methyl Orange indicator.",
+        "required_chemical": "methyl_orange",
+        "min_volume_ml": 0.1
+      },
+      {
+        "step_no": 6,
+        "instruction": "Continue titration against N/50 HCl until the Methyl Orange end point [M] (yellow to orange/red) and record total reading V2.",
+        "required_chemical": "hcl_std",
+        "min_volume_ml": 0.0
+      }
+    ]
+  },
+  {
+    "id": "exp_03_acetic_ph",
+    "code": "EXP-03",
+    "title": "To determine dissociation constant of weak acid using pH meter",
+    "aim": "To determine the equivalence point, pH at half-neutralization, and dissociation constant (Ka) of acetic acid (CH₃COOH) by pH-metric titration against standard 0.1 N NaOH.",
+    "reaction_type": "acid_base",
+    "titrant_id": "naoh_std",
+    "analyte_id": "ch3cooh_unk",
+    "unknown_conc_range": [
+      0.0065,
+      0.0115
+    ],
+    "required_apparatus": [
+      "burette_50",
+      "beaker_100",
+      "ph_meter",
+      "pipette_10"
+    ],
+    "required_chemicals": [
+      "naoh_std",
+      "ch3cooh_unk"
+    ],
+    "formula_hint": "pH = pKa + log([salt]/[acid]); Ka = 10^(-pKa)",
+    "result_unit": "Ka",
+    "manual_photos": [
+      "http://127.0.0.1:8000/uploads/exp_03_acetic_ph_7244_exp3.pdf",
+      "http://127.0.0.1:8000/uploads/exp_03_acetic_ph_6372_exp3.pdf"
+    ],
+    "questions": [
+      "What do you mean by pH, pOH and weak acid?",
+      "Give the name of the scientist who discovered pH.",
+      "Which solution is added in glass electrode?",
+      "Why is the nature of HCl vs NaOH pH-metric titration graph shaped the way it is?",
+      "Why is activation of the electrode needed prior to use and what care must be taken while using it?",
+      "List applications of pH-metry.",
+      "How can a glass electrode be represented?",
+      "What are the advantages of a glass electrode?",
+      "Why is there a sharp change in pH near the end point?",
+      "How is the pH-metric method superior to conventional methods of titration?"
+    ],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Calibrate the pH meter with a buffer solution of known pH.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 2,
+        "instruction": "Wash the glass electrode with distilled water.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 3,
+        "instruction": "Take 30 mL of acetic acid (CH₃COOH) in a 100 mL beaker and dip the glass electrode in it.",
+        "required_chemical": "ch3cooh_unk",
+        "min_volume_ml": 30.0
+      },
+      {
+        "step_no": 4,
+        "instruction": "Fill the burette with standard 0.1 N NaOH and measure the initial pH of the solution.",
+        "required_chemical": "naoh_std",
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 5,
+        "instruction": "Add standard 0.1 N NaOH in increments, swirl, and record pH readings well past the neutralization point.",
+        "required_chemical": "naoh_std",
+        "min_volume_ml": 0.0
+      }
+    ]
+  },
+  {
+    "id": "exp_04_conductometry",
+    "code": "EXP-04",
+    "title": "Conductometric Titration of Strong Acid (HCl) vs. Strong Base (NaOH)",
+    "aim": "Determine the normality and strength of unknown HCl solution conductometrically using standard 0.1 N NaOH.",
+    "reaction_type": "conductometry",
+    "titrant_id": "naoh_std",
+    "analyte_id": "hcl_unk",
+    "unknown_conc_range": [
+      0.06,
+      0.12
+    ],
+    "required_apparatus": [
+      "burette_50",
+      "beaker_100",
+      "pipette_10",
+      "conductivity_meter"
+    ],
+    "required_chemicals": [
+      "naoh_std",
+      "hcl_unk"
+    ],
+    "formula_hint": "N1·V1 (HCl) = N2·V2 (NaOH)  =>  N_HCl = (V_eq × 0.1) / 25",
+    "result_unit": "N (Normality)",
+    "manual_photos": [],
+    "questions": [
+      "Define conductance and specific conductance.",
+      "Explain the nature of graph of conductometric titration of Strong acid vs. Strong base in terms of mobility of ions.",
+      "Discuss the construction of electrode used for the conductometric titration.",
+      "What is the unit of conductance, specific conductance, equivalent conductance, and cell constant?",
+      "Give any two importances of conductometric titrations.",
+      "What is the effect of dilution on conductance?"
+    ],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Wash the conductivity cell with distilled water.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 2,
+        "instruction": "Calibrate the conductivity meter.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 3,
+        "instruction": "Fill the burette with standard 0.1 N NaOH solution.",
+        "required_chemical": "naoh_std",
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 4,
+        "instruction": "Take 25.0 mL of unknown HCl in the 100 mL beaker.",
+        "required_chemical": "hcl_unk",
+        "min_volume_ml": 25.0
+      },
+      {
+        "step_no": 5,
+        "instruction": "Dip the conductivity cell into the HCl solution.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 6,
+        "instruction": "Log the initial conductance reading at 0.00 mL.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 7,
+        "instruction": "Add 0.1 N NaOH in +3.0 mL steps, swirling and logging conductance after each addition.",
+        "required_chemical": "naoh_std",
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 8,
+        "instruction": "Continue past the V-minimum until conductance rises steadily to detect Veq.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 9,
+        "instruction": "Open the Lab Report to view the graph and calculated HCl strength.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      }
+    ]
+  },
+  {
+    "id": "exp_05_kmno4_beers_law",
+    "code": "EXP-05",
+    "title": "Determination of λmax of KMnO4, Verification of Beer's Law & Unknown Concentration",
+    "aim": "Prepare 0.002–0.010 M KMnO4 standards, verify λmax = 530 nm, and determine concentration of unknown KMnO4.",
+    "reaction_type": "colorimetric",
+    "titrant_id": "kmno4_std",
+    "analyte_id": "kmno4_unk",
+    "unknown_conc_range": [
+      0.008,
+      0.0085
+    ],
+    "required_apparatus": [
+      "pipette_10",
+      "beaker_100",
+      "colorimeter"
+    ],
+    "required_chemicals": [
+      "kmno4_std",
+      "kmno4_unk",
+      "distilled_water"
+    ],
+    "formula_hint": "A = ε · c · l  |  λmax = 530 nm  |  C_unk = (A_unk / A_std) × C_std",
+    "result_unit": "M (Molar)",
+    "manual_photos": [],
+    "questions": [
+      "What is the statement of Beer's law and Lambert's law?",
+      "KMnO4 solution reflects purple color. What is the color of absorbed radiation?",
+      "What is the source of radiation used in the colorimeter?",
+      "In UV spectroscopy, quartz cuvettes are used and not glass cuvettes. Why?",
+      "Give any three applications of Colorimetry.",
+      "Give the main components of a Colorimeter.",
+      "Which skills are acquired by the student through this experiment?"
+    ],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Part A: Fill Burette 1 with 0.01 M KMnO4 stock solution.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 2,
+        "instruction": "Part A: Fill Burette 2 with Distilled Water.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 3,
+        "instruction": "Part A: Prepare Flasks 1–5 (2/8, 4/6, 6/4, 8/2, 10/0 mL) to 10 mL total.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 4,
+        "instruction": "Part B: Switch ON the colorimeter and allow it to warm up.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 5,
+        "instruction": "Part B: Adjust 0% T using the Set Zero control.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 6,
+        "instruction": "Part B: Insert Blank (distilled water) cuvette and set 100% T.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 7,
+        "instruction": "Part B: Insert 0.006 M KMnO4 (Flask 3) and scan 400–700 nm filters.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 8,
+        "instruction": "Part B: Select the filter with maximum absorbance (λmax).",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 9,
+        "instruction": "Part C: At λmax, re-insert Blank cuvette and calibrate 100% T.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 10,
+        "instruction": "Part C: Wipe and measure A & %T for Flasks 1–5 (0.002–0.010 M).",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 11,
+        "instruction": "Part C: Measure A & %T for Unknown sample (Flask 6).",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 12,
+        "instruction": "Open Lab Report to verify Beer's law & find unknown concentration.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      }
+    ]
+  },
+  {
+    "id": "exp_06_potentiometry_fe2",
+    "code": "EXP-06",
+    "title": "Potentiometric Estimation of Fe(II) Present in Given Solution",
+    "aim": "Titrate 25 mL unknown Fe2+ solution acidified with 10 mL 2N H2SO4 against standard 0.1 N K2Cr2O7 potentiometrically.",
+    "reaction_type": "potentiometric",
+    "titrant_id": "k2cr2o7_std",
+    "analyte_id": "fe2_sample",
+    "unknown_conc_range": [
+      0.06,
+      0.12
+    ],
+    "required_apparatus": [
+      "burette_50",
+      "beaker_250",
+      "pipette_25",
+      "potentiometer"
+    ],
+    "required_chemicals": [
+      "k2cr2o7_std",
+      "fe2_sample",
+      "h2so4_dil"
+    ],
+    "formula_hint": "N_Fe2+ = (V_eq × 0.1) / 25.0  |  Strength (g/L) = N_Fe2+ × 55.85",
+    "result_unit": "g/L Fe(II)",
+    "manual_photos": [],
+    "questions": [],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Calibrate the potentiometer.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 2,
+        "instruction": "Connect Calomel electrode to (−) black and Pt electrode to (+) red terminal.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 3,
+        "instruction": "Add 25 mL unknown Fe²⁺ solution and 10 mL 2N H₂SO₄ to a 250 mL beaker.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 4,
+        "instruction": "Dip both electrodes in the solution and log the initial EMF (0.00 mL).",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 5,
+        "instruction": "Fill the burette with standard 0.1 N K₂Cr₂O₇ solution.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 6,
+        "instruction": "Add 0.5 mL K₂Cr₂O₇, swirl, and log E (mV) after each addition.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 7,
+        "instruction": "Continue until after the sharp jump in EMF levels off.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      },
+      {
+        "step_no": 8,
+        "instruction": "Plot E vs. V and ΔE/ΔV vs. V to find the equivalence point.",
+        "required_chemical": null,
+        "min_volume_ml": 0.0
+      }
+    ]
+  },
+  {
+    "id": "exp_07_chloride_mohr",
+    "code": "EXP-07",
+    "title": "Determination of Chloride Ion (Cl-) in Water Sample by Argentometric (Mohr's) Method",
+    "aim": "Titrate 50 mL water sample (X mL) and 50 mL distilled water blank (Y mL) against 0.02 N AgNO3 using K2CrO4 indicator.",
+    "reaction_type": "precipitation",
+    "titrant_id": "agno3_std",
+    "analyte_id": "nacl_sample",
+    "unknown_conc_range": [
+      0.003,
+      0.007
+    ],
+    "required_apparatus": [
+      "burette_50",
+      "conical_flask_250",
+      "pipette_25",
+      "dropper"
+    ],
+    "required_chemicals": [
+      "agno3_std",
+      "nacl_sample",
+      "k2cro4_ind",
+      "distilled_water"
+    ],
+    "formula_hint": "Chloride (ppm) = ((X - Y) × 0.02 × 35.45 × 1000) / 50",
+    "result_unit": "ppm Cl-",
+    "manual_photos": [],
+    "questions": [],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Fill burette with standard 0.02 N AgNO3 solution.",
+        "required_chemical": "agno3_std",
+        "min_volume_ml": 0.01
+      },
+      {
+        "step_no": 2,
+        "instruction": "Pipette 50.0 mL water sample into 250 mL conical flask.",
+        "required_chemical": "nacl_sample",
+        "min_volume_ml": 50.0
+      },
+      {
+        "step_no": 3,
+        "instruction": "Add 5 drops of 5% K2CrO4 indicator (yellow solution).",
+        "required_chemical": "k2cro4_ind",
+        "min_volume_ml": 0.25
+      },
+      {
+        "step_no": 4,
+        "instruction": "Titrate till persistent reddish-brown Ag2CrO4 endpoint (X mL).",
+        "required_chemical": "agno3_std",
+        "min_volume_ml": 5.0
+      }
+    ]
+  },
+  {
+    "id": "exp_08_coal_proximate",
+    "code": "EXP-08",
+    "title": "Proximate Analysis of Coal (Moisture, Volatile Matter, Ash & Fixed Carbon)",
+    "aim": "Determine % Moisture (100–110°C), % Volatile Matter (950°C), % Ash (700–800°C), and % Fixed Carbon of coal.",
+    "reaction_type": "thermal",
+    "titrant_id": null,
+    "analyte_id": "coal_sample",
+    "unknown_conc_range": [
+      0.01,
+      0.01
+    ],
+    "required_apparatus": [
+      "silica_crucible",
+      "bunsen_burner",
+      "analytical_balance"
+    ],
+    "required_chemicals": [
+      "coal_sample"
+    ],
+    "formula_hint": "% Fixed Carbon = 100 - (% Moisture + % Volatile Matter + % Ash)",
+    "result_unit": "% Fixed Carbon",
+    "manual_photos": [],
+    "questions": [],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Weigh powdered coal sample in silica crucible.",
+        "required_chemical": "coal_sample",
+        "min_volume_ml": 1.0
+      },
+      {
+        "step_no": 2,
+        "instruction": "Ignite Bunsen burner (>90°C) for moisture, volatile matter & ash stages.",
+        "required_chemical": "coal_sample",
+        "min_volume_ml": 1.0
+      }
+    ]
+  },
+  {
+    "id": "exp_09_copper_electroplating",
+    "code": "EXP-09",
+    "title": "Electroplating of Copper & Determination of Electrochemical Equivalent (ECE)",
+    "aim": "Electroplate copper at 0.5–1.5 A for 15 minutes in CuSO4 bath and determine ECE (Z).",
+    "reaction_type": "electrochemical",
+    "titrant_id": null,
+    "analyte_id": "cuso4_bath",
+    "unknown_conc_range": [
+      0.01,
+      0.01
+    ],
+    "required_apparatus": [
+      "beaker_250",
+      "electroplating_rig",
+      "analytical_balance"
+    ],
+    "required_chemicals": [
+      "cuso4_bath",
+      "distilled_water"
+    ],
+    "formula_hint": "ECE (Z) = (W2 - W1) / (I × t)  [Theoretical Z_Cu = 0.000329 g/C]",
+    "result_unit": "g/C",
+    "manual_photos": [],
+    "questions": [],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Fill 250 mL beaker with acidified CuSO4 electrolyte bath.",
+        "required_chemical": "cuso4_bath",
+        "min_volume_ml": 50.0
+      },
+      {
+        "step_no": 2,
+        "instruction": "Pass 0.5–1.5 A DC current for 15 min & weigh deposited Cu.",
+        "required_chemical": "cuso4_bath",
+        "min_volume_ml": 50.0
+      }
+    ]
+  },
+  {
+    "id": "exp_10_bakelite_resin",
+    "code": "EXP-10",
+    "title": "Preparation of Phenol-Formaldehyde Resin (Bakelite)",
+    "aim": "Synthesize thermosetting pink phenol-formaldehyde resin from phenol, glacial acetic acid, 40% formaldehyde, and conc. HCl.",
+    "reaction_type": "polymerization",
+    "titrant_id": null,
+    "analyte_id": "phenol_sol",
+    "unknown_conc_range": [
+      0.01,
+      0.01
+    ],
+    "required_apparatus": [
+      "beaker_100",
+      "pipette_10",
+      "bunsen_burner"
+    ],
+    "required_chemicals": [
+      "phenol_sol",
+      "glacial_acetic_acid",
+      "formaldehyde_sol",
+      "hcl_conc"
+    ],
+    "formula_hint": "n C6H5OH + n HCHO --(Conc. HCl)--> Pink Cross-Linked Bakelite Resin + n H2O",
+    "result_unit": "g Resin",
+    "manual_photos": [],
+    "questions": [],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Measure 5.0 mL of Phenol into 100 mL beaker.",
+        "required_chemical": "phenol_sol",
+        "min_volume_ml": 5.0
+      },
+      {
+        "step_no": 2,
+        "instruction": "Add 5.0 mL Glacial Acetic Acid & 2.5 mL 40% Formaldehyde.",
+        "required_chemical": "formaldehyde_sol",
+        "min_volume_ml": 2.5
+      },
+      {
+        "step_no": 3,
+        "instruction": "Add few mL Conc. HCl slowly with stirring & warm to form pink resin.",
+        "required_chemical": "hcl_conc",
+        "min_volume_ml": 2.0
+      }
+    ]
+  },
+  {
+    "id": "exp_11a_polyaniline",
+    "code": "EXP-11A",
+    "title": "Synthesis of Conducting Material Polyaniline (PANI)",
+    "aim": "Oxidatively polymerize 1 mL aniline in 50 mL 1 M HCl using 2.5 g Ammonium Persulfate (APS) in 50 mL water at 0–5°C.",
+    "reaction_type": "polymerization",
+    "titrant_id": null,
+    "analyte_id": "aniline_monomer",
+    "unknown_conc_range": [
+      0.01,
+      0.01
+    ],
+    "required_apparatus": [
+      "beaker_250",
+      "pipette_10"
+    ],
+    "required_chemicals": [
+      "aniline_monomer",
+      "hcl_1m",
+      "aps_oxidizer",
+      "distilled_water"
+    ],
+    "formula_hint": "Aniline + 1M HCl + (NH4)2S2O8 (0–5°C) -> Emeraldine Salt PANI (Dark Green)",
+    "result_unit": "g PANI",
+    "manual_photos": [],
+    "questions": [],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Take 1.0 mL Aniline in beaker.",
+        "required_chemical": "aniline_monomer",
+        "min_volume_ml": 1.0
+      },
+      {
+        "step_no": 2,
+        "instruction": "Add 50.0 mL of 1 M HCl and stir well.",
+        "required_chemical": "hcl_1m",
+        "min_volume_ml": 50.0
+      },
+      {
+        "step_no": 3,
+        "instruction": "Add 50.0 mL APS oxidizer dropwise at 0–5°C to form dark green PANI.",
+        "required_chemical": "aps_oxidizer",
+        "min_volume_ml": 50.0
+      }
+    ]
+  },
+  {
+    "id": "exp_11b_natural_fiber_composite",
+    "code": "EXP-11B",
+    "title": "Preparation of Natural Fiber Reinforced Polymer Composite",
+    "aim": "Fabricate a rigid natural fiber-reinforced epoxy composite using 10:1 epoxy-hardener matrix cured at 60°C.",
+    "reaction_type": "polymerization",
+    "titrant_id": null,
+    "analyte_id": "natural_fiber_mat",
+    "unknown_conc_range": [
+      0.01,
+      0.01
+    ],
+    "required_apparatus": [
+      "composite_mold",
+      "bunsen_burner",
+      "analytical_balance"
+    ],
+    "required_chemicals": [
+      "natural_fiber_mat",
+      "epoxy_resin",
+      "epoxy_hardener"
+    ],
+    "formula_hint": "Epoxy Resin : Hardener = 10 : 1  |  Thermal Cure at 60°C",
+    "result_unit": "Composite Sheet",
+    "manual_photos": [],
+    "questions": [],
+    "steps": [
+      {
+        "step_no": 1,
+        "instruction": "Arrange dried 5–8 cm natural fibers in waxed mold.",
+        "required_chemical": "natural_fiber_mat",
+        "min_volume_ml": 1.0
+      },
+      {
+        "step_no": 2,
+        "instruction": "Apply 10:1 Epoxy Resin + Amine Hardener matrix & cure at 60°C.",
+        "required_chemical": "epoxy_resin",
+        "min_volume_ml": 10.0
+      }
+    ]
+  }
+]

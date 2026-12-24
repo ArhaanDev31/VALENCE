@@ -1,0 +1,114 @@
+[
+  {
+    "id": "burette_50",
+    "name": "50 mL Borosilicate Burette",
+    "category": "glassware",
+    "capacity_ml": 50.0,
+    "description": "Graduated 0.05 mL least-count titration burette."
+  },
+  {
+    "id": "conical_flask_250",
+    "name": "250 mL Conical Flask",
+    "category": "glassware",
+    "capacity_ml": 250.0,
+    "description": "Standard Erlenmeyer flask for swirling titrations."
+  },
+  {
+    "id": "beaker_100",
+    "name": "100 mL Glass Beaker",
+    "category": "glassware",
+    "capacity_ml": 100.0,
+    "description": "Compact beaker for pH-metric, conductometric, and polymer reactions."
+  },
+  {
+    "id": "beaker_250",
+    "name": "250 mL Glass Beaker",
+    "category": "glassware",
+    "capacity_ml": 250.0,
+    "description": "Wide-mouth beaker for potentiometric electrodes and electroplating."
+  },
+  {
+    "id": "pipette_10",
+    "name": "10 mL Volumetric Pipette",
+    "category": "glassware",
+    "capacity_ml": 10.0,
+    "description": "Precision pipette for 10.0 mL standard/sample aliquots."
+  },
+  {
+    "id": "pipette_25",
+    "name": "25 mL Volumetric Pipette",
+    "category": "glassware",
+    "capacity_ml": 25.0,
+    "description": "Precision pipette for 25.0 mL analyte transfer."
+  },
+  {
+    "id": "dropper",
+    "name": "Indicator Dropper Pipette",
+    "category": "glassware",
+    "capacity_ml": 2.0,
+    "description": "Delivers 0.05 mL indicator drops."
+  },
+  {
+    "id": "ph_meter",
+    "name": "Digital pH Meter & Glass Electrode",
+    "category": "instrument",
+    "capacity_ml": null,
+    "description": "Measures solution pH (0.00–14.00) during weak acid titration."
+  },
+  {
+    "id": "conductivity_meter",
+    "name": "Digital Conductivity Meter",
+    "category": "instrument",
+    "capacity_ml": null,
+    "description": "Measures specific conductance in mS/cm."
+  },
+  {
+    "id": "colorimeter",
+    "name": "Photoelectric Colorimeter (400–700 nm)",
+    "category": "instrument",
+    "capacity_ml": null,
+    "description": "Measures optical density (Absorbance) and % Transmittance."
+  },
+  {
+    "id": "potentiometer",
+    "name": "Digital Potentiometer (Pt–Calomel)",
+    "category": "instrument",
+    "capacity_ml": null,
+    "description": "Measures redox EMF (mV) between Pt and saturated calomel electrodes."
+  },
+  {
+    "id": "silica_crucible",
+    "name": "Silica Crucible & Desiccator",
+    "category": "thermal",
+    "capacity_ml": null,
+    "description": "High-temperature crucible for proximate analysis of coal."
+  },
+  {
+    "id": "bunsen_burner",
+    "name": "Bunsen Burner / Heating Mantle",
+    "category": "thermal",
+    "capacity_ml": null,
+    "description": "Controlled thermal source for ignition and curing."
+  },
+  {
+    "id": "electroplating_rig",
+    "name": "DC Power Supply & Copper Electrodes",
+    "category": "instrument",
+    "capacity_ml": null,
+    "description": "0.5–1.5 A regulated DC rig for copper electroplating."
+  },
+  {
+    "id": "analytical_balance",
+    "name": "Analytical Balance (0.0001 g)",
+    "category": "instrument",
+    "capacity_ml": null,
+    "description": "Precision gravimetric balance."
+  },
+  {
+    "id": "composite_mold",
+    "name": "Composite Layup Mold & Roller",
+    "category": "apparatus",
+    "capacity_ml": null,
+    "description": "Waxed mold for hand-layup natural fiber composite sheets."
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "I": {
+    "division_name": "G-Division",
+    "branch": "First Year Engineering (Electronics & VLSI)",
+    "experiment_ids": [
+      "exp_01_edta_hardness",
+      "exp_02_alkalinity",
+      "exp_03_acetic_ph",
+      "exp_04_conductometry",
+      "exp_05_kmno4_beers_law",
+      "exp_06_potentiometry_fe2",
+      "exp_07_chloride_mohr",
+      "exp_08_coal_proximate",
+      "exp_09_copper_electroplating",
+      "exp_10_bakelite_resin",
+      "exp_11a_polyaniline",
+      "exp_11b_natural_fiber_composite",
+      "exp_exp_12_655"
+    ]
+  }
+}
